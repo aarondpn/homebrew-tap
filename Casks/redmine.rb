@@ -4,25 +4,25 @@ cask "redmine" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/redmine"]
   end
 
-  version "2.20.1"
+  version "2.20.2"
 
   on_macos do
     on_arm do
-      sha256 "dcbedbb01312ac16f1e80b4952011222a76238fbee8e16715619e8ff35eb39b9"
+      sha256 "0a4ffb013bc9580fb88edc6e44ecf01a657ff232acfa5ed90784c13c4f695a8d"
       url "https://github.com/aarondpn/redmine-cli/releases/download/v#{version}/redmine-cli-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "4557ecc568a88bf0bf292364ca79d622200e8e56334fe865886d38c6513ac34a"
+      sha256 "e3247cdd0b7c2cb5fd63cc187d28a04da75490dcf10f0db94431ff968e9caa63"
       url "https://github.com/aarondpn/redmine-cli/releases/download/v#{version}/redmine-cli-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "829e96b6062e983c2cb31ae045c9344b3796d3ffccebe291180eb803d3f8b881"
+      sha256 "6c8ecd7ec125a41f0a407408ad0fd0c0c7f6d490717b63be06e091d3a11fa047"
       url "https://github.com/aarondpn/redmine-cli/releases/download/v#{version}/redmine-cli-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "6d6d116cb4f95e9dccf65a50541fbdb2659740f302e8c92696c952cb3d6f8166"
+      sha256 "0931c8dca3d4d231595f65492b1e79939a8b4fe4659ef9e187761bb820013d35"
       url "https://github.com/aarondpn/redmine-cli/releases/download/v#{version}/redmine-cli-linux-amd64.tar.gz"
     end
   end
@@ -40,5 +40,5 @@ cask "redmine" do
   zsh_completion "completions/redmine.zsh"
   fish_completion "completions/redmine.fish"
 
-  # No zap stanza required
+  zap :not_required
 end
