@@ -4,25 +4,25 @@ cask "redmine" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/redmine"]
   end
 
-  version "2.20.3"
+  version "2.20.4"
 
   on_macos do
     on_arm do
-      sha256 "1cd6072100b97dd0a1411daa8d08f0adcbbf5c3b696afb0302fedd58de87e588"
+      sha256 "6bf5c9c5b97b23625b170ebd25a50a08c4f7b97ed56c0fef582d5c4b7237f698"
       url "https://github.com/aarondpn/redmine-cli/releases/download/v#{version}/redmine-cli-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "089f4d7fa088c893f39930d0b7bf032eb266d5816015f6305bf4a4dfdafa39f5"
+      sha256 "924214f4d4bf985707d05a9943c43f9dc5a21073bdba7af665dcc08ee53d584d"
       url "https://github.com/aarondpn/redmine-cli/releases/download/v#{version}/redmine-cli-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e026194ca43c506304d8731085461278897460e74c0ae9a0dfcac02ab155d31c"
+      sha256 "2536f57146af5f01b4d8b58f59281278ce89e69a8cec170d58ed75eea0ca2570"
       url "https://github.com/aarondpn/redmine-cli/releases/download/v#{version}/redmine-cli-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "fff2e601ab37953ce0a3e195b188c157bd83b39e28d80fbd79dd8df6d9ed5c22"
+      sha256 "772279f938f5d6fe61a8c7be7e214679e77340b9b59227e9b948ffff4e51edef"
       url "https://github.com/aarondpn/redmine-cli/releases/download/v#{version}/redmine-cli-linux-amd64.tar.gz"
     end
   end
